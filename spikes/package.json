@@ -10,7 +10,7 @@
   },
   "devDependencies": {
     "typescript": "~6.0.2",
-    "vite": "^8.1.6"
+    "vite": "^8.1.7"
   },
   "dependencies": {
     "@sqlite.org/sqlite-wasm": "^3.53.0-build1",
